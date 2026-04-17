@@ -1,0 +1,21 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function handleSubmit() {
+        const name = document.getElementById("name").value;
+        root.innerHTML = name
+      }
+    </script>
+  </head>
+  <body>
+    <!-- <form> -->
+    <p><input type="text" id="name" required /></p>
+    <button onclick="handleSubmit()">Submit</button>
+    <hr>
+    <div id="root"></div>
+    <!-- </form> -->
+  </body>
+</html>
